@@ -183,6 +183,13 @@ footer{background:#0B1420;color:#7C8B9C;font-size:13px;padding:52px 0 28px}
 footer h4{color:#E1E9F2;font-size:14.5px;margin-bottom:13px;font-family:var(--serif)}
 footer p,footer li{line-height:1.9}
 footer a:hover{color:#fff}
+.f-rel{padding:28px 0 26px;border-bottom:1px solid rgba(255,255,255,.09)}
+.f-rel h4{color:#E8EEF5;font-size:14px;margin-bottom:14px;font-family:var(--serif)}
+.f-rel-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.f-rel-list li{line-height:1.7}
+.f-rel-list a{display:block;padding:11px 14px;border:1px solid rgba(255,255,255,.1);border-radius:6px;font-size:12.6px;color:#9DAAB8;text-decoration:none;transition:border-color .18s,color .18s,background .18s}
+.f-rel-list a:hover{border-color:#3A639E;color:#F0F5FA;background:rgba(255,255,255,.04)}
+.f-rel-list a::before{content:"→";margin-right:7px;color:#3A639E;font-weight:700}
 .f-bot{padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.8px;color:#5E6E80}
 
 @media(max-width:940px){
@@ -198,6 +205,7 @@ footer a:hover{color:#fff}
   .flow{grid-template-columns:1fr 1fr;gap:24px 0}
   .fl:nth-child(odd){border-left:0;padding-left:0}
   .f-grid{grid-template-columns:1fr}
+  .f-rel-list{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   section{padding:54px 0}
@@ -522,6 +530,16 @@ footer a:hover{color:#fff}
       <p>电话 / 微信：13918043509（同号可加微信）<br>邮箱：13918043509@139.com<br>地址：上海市浦东新区世纪大道1198号世纪汇广场一座12楼（200122）<br>交通：地铁 2 / 4 / 6 / 9 号线世纪大道站<br>律所官网：<a href="http://www.ganuslaw.com" rel="nofollow noopener">www.ganuslaw.com</a></p>
     </div>
   </div>
+  <div class="wrap f-rel">
+    <h4>关联专题</h4>
+    <ul class="f-rel-list">
+        <li><a href="https://yuqiang1013.github.io/appeal-appeal/">民商事二审上诉｜二审上诉期限管理、上诉理由组织</a></li>
+        <li><a href="https://yuqiang1013.github.io/retrial/">申请再审｜法定再审事由与六个月申请期限</a></li>
+        <li><a href="https://yuqiang1013.github.io/complex-dispute/">复杂疑难案件全案代理｜证券·金融·股权·知产全流程代理</a></li>
+        <li><a href="https://yuqiang1013.github.io/defense-integration/">四类救济一体化服务｜二审·再审·检察监督·申诉路径决策</a></li>
+    </ul>
+  </div>
+
   <div class="wrap f-bot">
     <span>© 2026 上海君澜律师事务所 俞强律师　保留所有权利</span>
     <span>本页为一般性法律信息，不构成针对具体案件的法律意见。</span>
@@ -538,7 +556,9 @@ footer a:hover{color:#fff}
       "url": "https://yuqiang1013.github.io/procurator/",
       "name": "俞强律师·检察监督与抗诉专站",
       "inLanguage": "zh-CN",
-      "publisher": { "@id": "https://yuqiang1013.github.io/procurator/#attorney" }
+      "publisher": {
+        "@id": "https://yuqiang1013.github.io/procurator/#attorney"
+      }
     },
     {
       "@type": "LegalService",
@@ -547,20 +567,51 @@ footer a:hover{color:#fff}
       "serviceType": "检察监督申请与抗诉代理",
       "description": "俞强律师提供的民商事检察监督（检察建议、抗诉）申请与代理服务，涵盖监督条件筛查、管辖与期限核定、监控申请书起草与监督程序跟进。",
       "url": "https://yuqiang1013.github.io/procurator/",
-      "provider": { "@id": "https://yuqiang1013.github.io/procurator/#attorney" },
-      "areaServed": { "@type": "City", "name": "上海市" },
+      "provider": {
+        "@id": "https://yuqiang1013.github.io/procurator/#attorney"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "上海市"
+      },
       "telephone": "13918043509",
       "email": "13918043509@139.com",
-      "availableLanguage": ["zh-CN"],
+      "availableLanguage": [
+        "zh-CN"
+      ],
       "priceRange": "面议",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "检察监督服务项目",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "检察监督申请代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "抗诉案件代理" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "监督申请书与证据清单起草" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "再审与检察监督衔接方案设计" } }
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "检察监督申请代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "抗诉案件代理"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "监督申请书与证据清单起草"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "再审与检察监督衔接方案设计"
+            }
+          }
         ]
       }
     },
@@ -574,10 +625,25 @@ footer a:hover{color:#fff}
       "telephone": "13918043509",
       "email": "13918043509@139.com",
       "image": "https://yuqiang1013.github.io/procurator/assets/portrait.jpg",
-      "worksFor": { "@id": "https://yuqiang1013.github.io/procurator/#firm" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "北京大学" },
-      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "执业证号 13101201210159547" },
-      "knowsAbout": ["检察监督", "抗诉", "检察建议", "民事申诉", "再审驳回救济", "审判监督程序"]
+      "worksFor": {
+        "@id": "https://yuqiang1013.github.io/procurator/#firm"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "北京大学"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "执业证号 13101201210159547"
+      },
+      "knowsAbout": [
+        "检察监督",
+        "抗诉",
+        "检察建议",
+        "民事申诉",
+        "再审驳回救济",
+        "审判监督程序"
+      ]
     },
     {
       "@type": "Organization",
@@ -609,43 +675,158 @@ footer a:hover{color:#fff}
         "streetAddress": "世纪大道1198号世纪汇广场一座12楼",
         "postalCode": "200122"
       },
-      "geo": { "@type": "GeoCoordinates", "latitude": 31.2336, "longitude": 121.5225 },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 31.2336,
+        "longitude": 121.5225
+      },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00", "closes": "20:00"
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
       }
     },
     {
       "@type": "FAQPage",
       "@id": "https://yuqiang1013.github.io/procurator/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "二审败诉了，能直接向检察院申请监督吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "不能直接申请。依据人民检察院民事诉讼监督规则第二十七条第一项，当事人未向人民法院申请再审的，人民检察院不予受理。必须先向法院申请再审并取得驳回裁定，或在再审程序已完结后，再向同级人民检察院申请检察建议或者抗诉。" } },
-        { "@type": "Question", "name": "向哪个检察院申请？找错会被退回吗？",
-          "acceptedAnswer": { "@type": "Answer", "text": "应向作出生效判决、裁定的法院的同级人民检察院申请。基层法院作出生效裁判的向同级基层检察院申请，中级法院作出生效裁判的向同级市级检察院申请。找错层级可能导致不予受理或移送转办。" } },
-        { "@type": "Question", "name": "申请监督的期限是多久？",
-          "acceptedAnswer": { "@type": "Answer", "text": "依据人民检察院民事诉讼监督规则第二十条，应当在人民法院作出驳回再审申请的裁定或者再审判决、裁定发生法律效力之日起两年内提出。该期间为不变期间，不适用中止、中断、延长的规定。" } },
-        { "@type": "Question", "name": "检察机关审查后会不会直接改判？",
-          "acceptedAnswer": { "@type": "Answer", "text": "不会。民事检察监督不替代法院审判、不直接改判案件，主要通过检察建议、抗诉方式督促法院纠错。检察机关在三个月内审查完毕，作出提出或者不予提出检察建议或者抗诉的决定。" } },
-        { "@type": "Question", "name": "同一案件可以申请几次监督？",
-          "acceptedAnswer": { "@type": "Answer", "text": "原则上只有一次机会。依据民事诉讼法第二百二十条第四款，当事人不得再次向人民检察院申请检察建议或者抗诉。若检察机关已审查终结，或已依抗诉、检察建议作出再审裁判，对该再审结果不得再申请监督。" } },
-        { "@type": "Question", "name": "哪些情况会被不予受理？",
-          "acceptedAnswer": { "@type": "Answer", "text": "依据监督规则第二十七条共九种情形，包括：未向法院申请再审的；再审申请超期且不可归责于自身原因；法院正在法定期限内审查再审申请的；法院已裁定再审尚未审结的；判决调解解除婚姻关系的（财产分割部分除外）；检察院已审查终结的；依抗诉或检察建议再审后作出的裁判；申请监督超过两年期限的；以及其他不应受理情形。" } },
-        { "@type": "Question", "name": "法院拖延不处理我的再审申请怎么办？",
-          "acceptedAnswer": { "@type": "Answer", "text": "可依据民事诉讼法第二百二十条第一款第二项申请监督。建议先保留申请再审的受理凭证、送达回证，并向法院提交书面催告并留存送达记录，形成法院逾期未作裁定的证据链，再向同级检察院提交监督申请。" } },
-        { "@type": "Question", "name": "由律师代理申请监督需要哪些授权文件？",
-          "acceptedAnswer": { "@type": "Answer", "text": "依检察机关要求，委托代理人为律师的，应提交律师执业证书、律师事务所证明和授权委托书；同时还需提交监督申请书、身份证明材料、法院全部裁判文书及证据清单。" } },
-        { "@type": "Question", "name": "法院本身存在违法行为，但当事人没有申请再审，怎么办？",
-          "acceptedAnswer": { "@type": "Answer", "text": "依据民事诉讼法第二百一十九条，检察机关对已发生法律效力的判决、裁定发现有第二百一十一条规定情形之一的，可以提出抗诉或向同级法院提出检察建议并报上级人民检察院备案。检察机关可依职权启动监督，不以当事人申请为前提。" } }
+        {
+          "@type": "Question",
+          "name": "二审败诉了，能直接向检察院申请监督吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能直接申请。依据人民检察院民事诉讼监督规则第二十七条第一项，当事人未向人民法院申请再审的，人民检察院不予受理。必须先向法院申请再审并取得驳回裁定，或在再审程序已完结后，再向同级人民检察院申请检察建议或者抗诉。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "向哪个检察院申请？找错会被退回吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "应向作出生效判决、裁定的法院的同级人民检察院申请。基层法院作出生效裁判的向同级基层检察院申请，中级法院作出生效裁判的向同级市级检察院申请。找错层级可能导致不予受理或移送转办。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "申请监督的期限是多久？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "依据人民检察院民事诉讼监督规则第二十条，应当在人民法院作出驳回再审申请的裁定或者再审判决、裁定发生法律效力之日起两年内提出。该期间为不变期间，不适用中止、中断、延长的规定。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "检察机关审查后会不会直接改判？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。民事检察监督不替代法院审判、不直接改判案件，主要通过检察建议、抗诉方式督促法院纠错。检察机关在三个月内审查完毕，作出提出或者不予提出检察建议或者抗诉的决定。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "同一案件可以申请几次监督？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "原则上只有一次机会。依据民事诉讼法第二百二十条第四款，当事人不得再次向人民检察院申请检察建议或者抗诉。若检察机关已审查终结，或已依抗诉、检察建议作出再审裁判，对该再审结果不得再申请监督。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "哪些情况会被不予受理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "依据监督规则第二十七条共九种情形，包括：未向法院申请再审的；再审申请超期且不可归责于自身原因；法院正在法定期限内审查再审申请的；法院已裁定再审尚未审结的；判决调解解除婚姻关系的（财产分割部分除外）；检察院已审查终结的；依抗诉或检察建议再审后作出的裁判；申请监督超过两年期限的；以及其他不应受理情形。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "法院拖延不处理我的再审申请怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可依据民事诉讼法第二百二十条第一款第二项申请监督。建议先保留申请再审的受理凭证、送达回证，并向法院提交书面催告并留存送达记录，形成法院逾期未作裁定的证据链，再向同级检察院提交监督申请。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "由律师代理申请监督需要哪些授权文件？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "依检察机关要求，委托代理人为律师的，应提交律师执业证书、律师事务所证明和授权委托书；同时还需提交监督申请书、身份证明材料、法院全部裁判文书及证据清单。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "法院本身存在违法行为，但当事人没有申请再审，怎么办？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "依据民事诉讼法第二百一十九条，检察机关对已发生法律效力的判决、裁定发现有第二百一十一条规定情形之一的，可以提出抗诉或向同级法院提出检察建议并报上级人民检察院备案。检察机关可依职权启动监督，不以当事人申请为前提。"
+          }
+        }
       ]
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://yuqiang1013.github.io/procurator/" },
-        { "@type": "ListItem", "position": 2, "name": "监督情形", "item": "https://yuqiang1013.github.io/procurator/#condition" },
-        { "@type": "ListItem", "position": 3, "name": "常见问题", "item": "https://yuqiang1013.github.io/procurator/#faq" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://yuqiang1013.github.io/procurator/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "监督情形",
+          "item": "https://yuqiang1013.github.io/procurator/#condition"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "常见问题",
+          "item": "https://yuqiang1013.github.io/procurator/#faq"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://yuqiang1013.github.io/procurator/#related",
+      "name": "俞强律师关联专题站点",
+      "description": "同一律师在民商事二审、再审、检察监督与复杂疑难案件领域的关联服务页面。",
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "民商事二审上诉｜二审上诉期限管理、上诉理由组织",
+          "url": "https://yuqiang1013.github.io/appeal-appeal/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "申请再审｜法定再审事由与六个月申请期限",
+          "url": "https://yuqiang1013.github.io/retrial/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "复杂疑难案件全案代理｜证券·金融·股权·知产全流程代理",
+          "url": "https://yuqiang1013.github.io/complex-dispute/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "四类救济一体化服务｜二审·再审·检察监督·申诉路径决策",
+          "url": "https://yuqiang1013.github.io/defense-integration/"
+        }
       ]
     }
   ]
